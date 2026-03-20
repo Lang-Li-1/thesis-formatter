@@ -1,0 +1,36 @@
+{
+  "references": [
+    "[1]  SMITH J, DOE A. Deep learning for natural language processing[J]. Journal of AI Research, 2023, 45(2): 123-145.",
+    "[2]  张三, 李四. 基于机器学习的文本分类研究[J]. 计算机学报, 2022, 44(8): 1680-1695.",
+    "[3]  WANG X, CHEN Y, LIU Z. A survey of pre-trained language models[J]. ACM Computing Surveys, 2024, 56(1): 1-35.",
+    "[4]  BROWN T B, MANN B, RYDER N, et al. Language models are few-shot learners[C]. Advances in Neural Information Processing Systems, 2020: 1877-1901.",
+    "[5]  李明. 自然语言处理导论[M]. 北京: 清华大学出版社, 2021: 56-78."
+  ],
+  "citations": [
+    {
+      "paragraph": 10,
+      "ref": 1,
+      "reason": "引用深度学习在NLP中的应用"
+    },
+    {
+      "paragraph": 15,
+      "ref": 2,
+      "reason": "引用国内文本分类研究"
+    },
+    {
+      "paragraph": 20,
+      "ref": 3,
+      "reason": "引用预训练语言模型综述"
+    },
+    {
+      "paragraph": 25,
+      "ref": 4,
+      "reason": "引用GPT-3论文"
+    },
+    {
+      "paragraph": 30,
+      "ref": 5,
+      "reason": "引用教材"
+    }
+  ]
+}
